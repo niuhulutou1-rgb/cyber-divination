@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-canvas: #fafaf8;
+    --bg-surface: #ffffff;
+    --bg-subtle: #f3f2ee;
+    --border-hairline: #e6e4de;
+    --ink-primary: #161615;
+    --ink-secondary: #5c5b57;
+    --ink-muted: #8c8a84;
+    --accent-seal: #a82424;
+    --accent-jade: #0f766e;
+  }
+
+  .dark {
+    --bg-canvas: #0b0b0c;
+    --bg-surface: #131315;
+    --bg-subtle: #1c1c20;
+    --border-hairline: #26262b;
+    --ink-primary: #f2f1ed;
+    --ink-secondary: #a1a09a;
+    --ink-muted: #6e6d68;
+    --accent-seal: #e05a5a;
+    --accent-jade: #2dd4bf;
+  }
+
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+      "Microsoft YaHei", "Noto Sans SC", "Inter", sans-serif;
+    scroll-behavior: smooth;
+  }
+}
+
+.font-serif-cn {
+  font-family: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", Georgia, serif;
+}
+
+.font-mono-num {
+  font-variant-numeric: tabular-nums;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.surface-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+}
+
+.subtle-chip {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-hairline);
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(128, 128, 120, 0.25);
+  border-radius: 999px;
+}

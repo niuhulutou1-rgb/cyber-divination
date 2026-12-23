@@ -1,0 +1,73 @@
+import type { PresetCase } from './types';
+
+/**
+ * 《千里命稿·应运篇》真实经典命例（用于开箱体验与算法自动校验）
+ */
+export const PRESET_CASES: PresetCase[] = [
+  {
+    id: 'mei-lanfang',
+    name: '梅兰芳',
+    nameEn: 'Mei Lanfang',
+    subtitle: '甲午 · 甲戌 · 丁酉 · 癸卯（京剧大师）',
+    subtitleEn: 'Peking Opera Master (1894)',
+    sourceNote: '出自《千里命稿·应运篇》：木火太旺，喜酉金癸水裁成，金水大运艺名震世。',
+    input: {
+      name: '梅兰芳',
+      calendarType: 'solar',
+      year: 1894,
+      month: 10,
+      day: 22,
+      hour: 6,
+      minute: 0,
+      gender: 'male',
+      longitude: 120.0,
+      cityName: '北京（按原书标准时辰）',
+      useTrueSolarTime: false,
+      ziHourMode: 'next_day',
+    },
+  },
+  {
+    id: 'wei-qianli',
+    name: '韦千里（自造）',
+    nameEn: 'Wei Qianli (Author)',
+    subtitle: '辛亥 · 辛卯 · 庚子 · 庚辰（本书作者）',
+    subtitleEn: 'Author of Qianli Minggao (1911)',
+    sourceNote: '出自《千里命稿·应运篇》：春金失令，喜土金帮扶、微火暖局，中年成名。',
+    input: {
+      name: '韦千里',
+      calendarType: 'solar',
+      year: 1911,
+      month: 3,
+      day: 31,
+      hour: 8,
+      minute: 0,
+      gender: 'male',
+      longitude: 120.0,
+      cityName: '嘉兴（按原书标准时辰）',
+      useTrueSolarTime: false,
+      ziHourMode: 'next_day',
+    },
+  },
+  {
+    id: 'zhang-taiyan',
+    name: '章太炎',
+    nameEn: 'Zhang Taiyan',
+    subtitle: '戊辰 · 乙丑 · 癸卯 · 庚申（国学大师）',
+    subtitleEn: 'Classical Scholar (1869)',
+    sourceNote: '出自《千里命稿·应运篇》：寒冬癸水，官印两透，食神吐秀，名垂学林。',
+    input: {
+      name: '章太炎',
+      calendarType: 'solar',
+      year: 1869,
+      month: 1,
+      day: 12,
+      hour: 16,
+      minute: 0,
+      gender: 'male',
+      longitude: 120.0,
+      cityName: '余杭（按原书标准时辰）',
+      useTrueSolarTime: false,
+      ziHourMode: 'next_day',
+    },
+  },
+];
